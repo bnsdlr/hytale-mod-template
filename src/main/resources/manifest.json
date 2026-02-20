@@ -1,0 +1,22 @@
+{
+    "Group": "Plugin",
+    "Name": "Plugin",
+    "Version": "0.0.1",
+    "Description": "...",
+    "Authors": [
+        {
+            "Name": "niemand"
+        }
+    ],
+    "Website": "",
+    "ServerVersion": "*",
+    "Dependencies": {
+        
+    },
+    "OptionalDependencies": {
+        
+    },
+    "DisabledByDefault": false,
+    "IncludesAssetPack": true,
+    "Main": "de.bsdlr.plugin.Plugin"
+}
